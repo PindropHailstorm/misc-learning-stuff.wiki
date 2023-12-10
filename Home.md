@@ -2,3 +2,7 @@ This page will be cleaned up later.
 Good resources:
 [Data Science Scoop](https://github.com/datasciencescoop):
 
+
+https://chat.openai.com/share/6a7e8082-c20d-46f8-96bc-2ee143c1613e
+https://chat.openai.com/share/60ea76a9-f1fb-479d-a37f-8e67471d5ae7
+https://chat.openai.com/share/62dd9cda-ddfd-491e-b0c2-7ef09a1e1e42
