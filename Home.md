@@ -10,3 +10,4 @@ https://chat.openai.com/share/a20996ff-9aaf-4080-bfb3-2a06762d937a
 no
 https://chat.openai.com/share/7226855e-de70-42c3-9d4a-644314a4c8de
 
+[on.zip](https://github.com/PindropHailstorm/misc-learning-stuff/files/13678590/on.zip)
