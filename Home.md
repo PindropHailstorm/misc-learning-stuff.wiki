@@ -11,6 +11,7 @@ no
 https://chat.openai.com/share/7226855e-de70-42c3-9d4a-644314a4c8de
 
 [on.zip](https://github.com/PindropHailstorm/misc-learning-stuff/files/13678590/on.zip)
+[Practical 01.zip](https://github.com/user-attachments/files/27574383/Practical.01.zip)
 
 https://docs.google.com/document/d/1XmSH_LtPCuxoNAgQmVf9pxAIITxog_HJalxgUAC4cR0/edit?usp=drivesdk Parallel
 https://docs.google.com/document/d/1Yb4iZ-0FDcPJd1mD1u12VSrK_eFAn31z6fIHYOcg1Z0/edit?usp=drivesdk CC
